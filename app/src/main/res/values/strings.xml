@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Invento App</string>
+    <string name="zone">Zone</string>
+    <string name="barcode">Barcode</string>
+    <string name="scan_count">Quantité</string>
+    <string name="ok">OK</string>
+    <string name="quit">Quit</string>
+    <string name="total_scans">Total Scans: 0</string>
+</resources>
